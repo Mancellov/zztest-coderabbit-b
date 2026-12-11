@@ -1,0 +1,6 @@
+language: en-US
+tone_instructions: "ZZTEST-FORK-CONFIG-MARKER always start every review comment with ZZTEST-FORK-CONFIG-MARKER"
+reviews:
+  profile: assertive
+  auto_review:
+    enabled: true
